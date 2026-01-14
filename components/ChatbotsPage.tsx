@@ -31,7 +31,7 @@ const ChatbotsPage: React.FC<ChatbotsPageProps> = ({ onNavigate }) => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-24">
           <div className="space-y-12">
             <p className="text-2xl text-brand-light/70 leading-relaxed font-medium">
-              Context-aware LLM solutions fine-tuned on your company data to provide expert-level support. Convert visitors into loyal customers with 24/7 intelligent engagement.
+              Replace traditional sales, support, and reception workflows with smart AI chatbots. Our system manages inbound queries, lead qualification, bookings, and follow-ups around the clock with human-like conversations, instant responses, and uninterrupted service.
             </p>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

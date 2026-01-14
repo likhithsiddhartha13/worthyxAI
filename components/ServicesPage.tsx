@@ -9,7 +9,7 @@ const SERVICE_DETAILS = [
     id: 'voice-agents',
     title: 'AI VOICE AGENTS',
     category: 'Communication Automation',
-    description: 'Human-grade vocal synthesis and natural language understanding for real-time telephonic interaction.',
+    description: 'Replace your entire cold calling, sales, and receptionist operations with ultra-realistic AI voice agents with human-grade emotional intelligence.',
     specs: ['Latency: < 400ms', 'Multi-lingual Support: 50+ Languages', 'Emotional Intelligence: Adaptive Tonal Response'],
     image: '/images/VoiceAgent.png',
     benefits: ['Scale to 10,000 concurrent calls', '0% turnover, 100% compliance', 'Instant CRM synchronization']
@@ -27,7 +27,7 @@ const SERVICE_DETAILS = [
     id: 'chatbots',
     title: 'ELITE AI CHATBOTS',
     category: 'Customer Success',
-    description: 'Context-aware LLM solutions fine-tuned on your company data to provide expert-level support.',
+    description: 'Replace traditional sales, support, and reception workflows with smart AI chatbots that manage queries, leads, and bookings 24/7.',
     specs: ['Models: Custom Fine-tuned LLMs', 'Integration: WhatsApp, Slack, Custom Web', 'Accuracy: 99.8% Grounded Knowledge'],
     image: '/images/ChatBot.png',
     benefits: ['24/7 autonomous support', 'Direct lead qualification into CRM', 'Continuous learning from interaction']
@@ -36,7 +36,7 @@ const SERVICE_DETAILS = [
     id: 'avatars',
     title: 'AI VIDEO AVATARS',
     category: 'Digital Presence',
-    description: 'Photo-realistic synthetic media for personalized marketing and training at scale.',
+    description: 'Replace traditional content creation with lifelike AI avatars that produce videos, explain ideas, and engage audiences at scale.',
     specs: ['Resolution: 4K Ultra HD', 'Sync: Frame-accurate lip-syncing', 'Voice: Studio-quality cloning'],
     image: '/images/AiAvatar.png',
     benefits: ['Personalized video for every lead', 'No camera, crew, or studio needed', 'Instant multi-language content generation']

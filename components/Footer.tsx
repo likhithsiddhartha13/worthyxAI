@@ -41,11 +41,6 @@ const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
               <span>Instagram</span>
             </a>
           </div>
-          <div className="flex flex-col gap-5">
-            <span className="text-brand-accent font-extrabold tracking-widest border-b border-brand-accent/20 pb-2 mb-2">Legal</span>
-            <a href="#" className="hover:text-brand-light transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-brand-light transition-colors">Terms of Use</a>
-          </div>
         </div>
         
         <div className="text-left md:text-right">

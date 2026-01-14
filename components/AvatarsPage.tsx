@@ -31,7 +31,7 @@ const AvatarsPage: React.FC<AvatarsPageProps> = ({ onNavigate }) => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-24">
           <div className="space-y-12">
             <p className="text-2xl text-brand-light/70 leading-relaxed font-medium">
-              Photo-realistic synthetic media for personalized marketing and training at scale. Create studio-quality video content without cameras, crews, or expensive production.
+              Replace traditional content creation with lifelike AI avatars that produce videos, explain ideas, and engage audiences at scale. Our avatars deliver consistent, human-like expressions and voice, enabling creators to publish high-quality content faster, without cameras, studios, or downtime.
             </p>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

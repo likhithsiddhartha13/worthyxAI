@@ -83,9 +83,9 @@ const AboutPage: React.FC<AboutPageProps> = ({ onNavigate }) => {
         <div className="flex flex-col-reverse lg:flex-row gap-20 items-center">
           <div className="lg:w-1/3 w-full aspect-[3/4] bg-brand-charcoal border border-brand-light/10 rounded-[3rem] relative overflow-hidden group">
              <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=1000"
+                src="/images/Ceo.png"
                 alt="Founder"
-                className="w-full h-full object-cover group-hover:scale-105 transition-all duration-1000 grayscale hover:grayscale-0"
+                className="w-full h-full object-cover group-hover:scale-105 transition-all duration-1000"
              />
           </div>
           <div className="lg:w-2/3">

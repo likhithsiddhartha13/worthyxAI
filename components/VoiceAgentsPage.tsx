@@ -31,7 +31,7 @@ const VoiceAgentsPage: React.FC<VoiceAgentsPageProps> = ({ onNavigate }) => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-24">
           <div className="space-y-12">
             <p className="text-2xl text-brand-light/70 leading-relaxed font-medium">
-              Human-grade vocal synthesis and natural language understanding for real-time telephonic interaction. Scale your communication without losing the personal touch.
+              Replace your entire cold calling, sales, and receptionist teams with ultra-realistic AI voice agents. Our technology handles outbound prospecting, inbound lead qualification, and 24/7 front-desk support with human-grade emotional intelligence and zero downtime.
             </p>
             
             <div className="grid grid-cols-1 gap-8">
