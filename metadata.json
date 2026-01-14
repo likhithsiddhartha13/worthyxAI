@@ -1,0 +1,7 @@
+{
+  "name": "worthyxAi - AI Automation Agency",
+  "description": "A cutting-edge automation agency specializing in AI Voice Agents, Web Development, Chatbots, and AI Avatars. Experience the future of business efficiency with our custom AI solutions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
